@@ -5,7 +5,6 @@ MY OFFICIAL GIT HUB PROFILE ' README'
 
 [![Profile Views](https://komarev.com/ghpvc/?username=siddharth70286-design)](https://github.com/siddharth70286-design)
 [![GitHub stats](https://github-readme-stats.vercel.app/api?username=siddharth70286-design&show_icons=true&theme=radical)](https://github.com/siddharth70286-design)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=siddharth70286-design&layout=compact&theme=radical)](https://github.com/siddharth70286-design)
 
 ---
 
