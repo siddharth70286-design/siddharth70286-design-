@@ -25,10 +25,10 @@ MY OFFICIAL GIT HUB PROFILE ' README'
 ---
 
 ## 🛠 Skills & tools
-- Programming: Python (NumPy, pandas)
-- Science: Analytical chemistry, basics of nanotechnology
+- Programming: Python (NumPy, pandas),html
+- Science: Analytical chemistry, basics of nanotechnology,polymeric chemistry ,green chemistry 
 - Education & communication: Science writing and curriculum-focused content for school students
-- Tools: Git, basic data analysis libraries
+- Tools: Git, numpy ,excel ,pandas 
 
 ---
 
@@ -38,7 +38,6 @@ MY OFFICIAL GIT HUB PROFILE ' README'
 - Nanotech course — Basic nanotechnology (Kshitij, IIT Kharagpur affiliated)
 - Education project — Chemistry book for 10th standard (in progress)
 
-(If you want, I can add project links and short descriptions — paste repo URLs.)
 
 ---
 
