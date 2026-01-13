@@ -33,7 +33,7 @@ MY OFFICIAL GIT HUB PROFILE ' README'
 ---
 
 ## 📚 Projects & highlights
-- Research — Purification of crude glycerol  
+- Research — Purification of crude glycerol  ( DOI: 10.22541/au.176825046.61928522/v1 )
   - Reduced purification cost by ~66% through process optimization and cost analysis. (Write-up / repository: add link once available)
 - Nanotech course — Basic nanotechnology (Kshitij, IIT Kharagpur affiliated)
 - Education project — Chemistry book for 10th standard (in progress)
